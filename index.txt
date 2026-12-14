@@ -1,2 +1,1 @@
-my first git repo
-this is git practical
+my first repo
